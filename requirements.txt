@@ -15,7 +15,7 @@ plotly==5.9.0
 
 scikit-learn==1.7.2
 statsmodels==0.14.6
-patsy==1.0.2
+patsy==1.0.3
 xgboost==3.2.0
 umap-learn==0.5.7
 
